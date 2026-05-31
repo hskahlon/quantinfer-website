@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — QuantInfer</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0f0f11;
+      --surface: #18181b;
+      --border: #27272a;
+      --accent: #6366f1;
+      --accent-light: #818cf8;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+    }
+    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.7; }
+    a { color: var(--accent-light); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo { font-size: 1.1rem; font-weight: 700; letter-spacing: -0.02em; color: var(--text); }
+    .logo span { color: var(--accent-light); }
+    nav { display: flex; gap: 1.5rem; font-size: 0.9rem; color: var(--muted); }
+
+    .content {
+      max-width: 680px;
+      margin: 4rem auto;
+      padding: 0 2rem;
+    }
+    .content h1 { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--muted); font-size: 1rem; margin-bottom: 3rem; }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2.5rem;
+    }
+    .contact-card h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .contact-card p { color: #d4d4d8; font-size: 0.95rem; margin-bottom: 1rem; }
+    .contact-card a.btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.6rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: background 0.15s;
+    }
+    .contact-card a.btn:hover { background: var(--accent-light); text-decoration: none; }
+
+    h2.section { font-size: 1.1rem; font-weight: 700; margin: 2.5rem 0 1rem; }
+    .faq { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    .faq-item { border-bottom: 1px solid var(--border); padding: 1.25rem 1.5rem; }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-item strong { display: block; font-size: 0.95rem; margin-bottom: 0.4rem; }
+    .faq-item p { color: #d4d4d8; font-size: 0.9rem; margin: 0; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 6rem;
+    }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--text); }
+    .footer-links { display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 0.75rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Quant<span>Infer</span></a>
+    <nav>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <h1>Support</h1>
+    <p class="subtitle">Having an issue with one of our apps? We're here to help.</p>
+
+    <div class="contact-card">
+      <h2>Contact Us</h2>
+      <p>Send us an email and we'll get back to you as soon as possible — typically within 1–2 business days.</p>
+      <a href="mailto:sales@quantinfer.com" class="btn">Email Support</a>
+    </div>
+
+    <h2 class="section">Frequently Asked Questions</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <strong>How do I request a refund?</strong>
+        <p>All purchases are processed by Apple. To request a refund, visit <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> and sign in with your Apple ID.</p>
+      </div>
+      <div class="faq-item">
+        <strong>How do I restore a purchase?</strong>
+        <p>Open the app, go to Settings, and tap "Restore Purchases." Make sure you're signed in with the same Apple ID used for the original purchase.</p>
+      </div>
+      <div class="faq-item">
+        <strong>The app isn't working correctly. What should I do?</strong>
+        <p>Try force-quitting the app and reopening it. If the issue persists, try restarting your device. If it still occurs, please email us with your device model and iOS version so we can investigate.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Where is my data stored?</strong>
+        <p>Your data is stored locally on your device. See our <a href="privacy.html">Privacy Policy</a> for full details.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </div>
+    <div>&copy; 2026 QuantInfer. All rights reserved.</div>
+  </footer>
+</body>
+</html>
